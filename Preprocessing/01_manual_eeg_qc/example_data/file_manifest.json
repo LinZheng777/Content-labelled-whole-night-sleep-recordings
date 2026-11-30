@@ -1,0 +1,27 @@
+[
+  {
+    "file": "example_data/example_info.mat",
+    "bytes": 355,
+    "sha256": "8f7794b2dd0ddf5c81aba8abd385a0adc3880f7b6e2340c54a0a0257f23f7f3d"
+  },
+  {
+    "file": "example_data/sub-demo_eeg.mat",
+    "bytes": 28233398,
+    "sha256": "63b411057815a605a6b5e96d62038f4fddc23d1e6fa8fccad6dbe29ed37f74ff"
+  },
+  {
+    "file": "example_data/sub-demo_staging.mat",
+    "bytes": 325,
+    "sha256": "74c2d46bd63c937d814730ccc933a610d9896f3e9bee24a35afbeb7201a841ed"
+  },
+  {
+    "file": "generate_example_data.m",
+    "bytes": 2951,
+    "sha256": "49e295415ed71704dd9c4c4113670c05fc493925f443895ae1977bccf742b6eb"
+  },
+  {
+    "file": "run_demo_NREM.m",
+    "bytes": 579,
+    "sha256": "a06c1d94849c8732249e66853fca80dcac6473671004d1d9254189d21b70892b"
+  }
+]

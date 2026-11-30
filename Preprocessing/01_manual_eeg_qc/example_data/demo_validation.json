@@ -1,0 +1,14 @@
+{
+  "synthetic_only": true,
+  "nrem_gui_screens": 8,
+  "nrem_output": "example_outputs/verified_NREM_20261026_110532_427",
+  "rem_checkpoint": "example_outputs/verified_REM_20261026_110532_427/sub-demo_REM_review.mat",
+  "verified": [
+    "whole-night FIR filters",
+    "250-to-125-Hz resampling",
+    "eight NREM GUI screens with default decisions",
+    "NREM interpolation/export",
+    "REM GUI callback and whole-epoch rejection",
+    "original epoch mapping"
+  ]
+}

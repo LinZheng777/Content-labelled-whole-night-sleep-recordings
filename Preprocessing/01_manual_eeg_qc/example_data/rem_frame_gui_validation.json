@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "checks": [
+    "whole-night filtering and REM extraction",
+    "fixed 0-30-s frame",
+    "59 retained channels",
+    "explicit Keep/Reject callbacks",
+    "incomplete save blocked",
+    "autosave and resume",
+    "original epoch mapping",
+    "final 59-channel export"
+  ],
+  "output_dir": "example_outputs/verified_REM_frames_20261026_112401_058"
+}
