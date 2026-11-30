@@ -2,10 +2,6 @@
 
 Install Python, Tk, mne, numpy, pandas, scipy and matplotlib. Run the commands in this directory. Use a separate output folder for each participant and night. Input EEG and staging must start at the same instant, with one 30-second stage per row. The default CSV column is Stage and REM is 4. Use --column to select another header.
 
-    python step01_review_rem.py extract --eeg recording.vhdr --staging stages.csv --subject sub-013 --night rest --output output/sub-013_rest
-    python step01_review_rem.py review output/sub-013_rest
-    python step02_extract_rem_features.py output/sub-013_rest
-
 The first command extracts all complete REM epochs and opens the GUI. Use --extract-only to defer review. Whole-night FIF, BrainVision, EDF and continuous EEGLAB SET inputs are supported. For a split recording list all parts after --eeg in chronological order. Parts must be contiguous with no missing recording time. Supply the signals at the desired preprocessing/reference stage. Extraction preserves their values; ICA, filtering and rereferencing are separate upstream steps.
 
 Each frame shows one original 30-second REM interval. The reviewer visually inspects the traces for residual artefacts and assigns one good/bad label to the entire epoch. Adjacent-channel counts play no role in this decision. ECG and EMG are excluded. Use Next channels to inspect all remaining channels and Zoom to adjust the vertical scale. Good / keep and Bad / reject save the decision immediately and advance. Previous allows corrections. Close and resume at any time. The original epoch indices, onset in seconds, duration, participant, night, stage and decisions are in rem_qc.csv. Unreviewed epochs are pending. Keep rem.npy, rem-info.fif and the CSV together in their original row order.
